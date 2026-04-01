@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#08111f" />
+  <title>TailTalk — Success Stories</title>
+  <meta name="description" content="See why families, pet lovers, and early supporters are excited about TailTalk VoiceBand — the future of pet-to-human communication." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .reviews-page {
+      width: min(100%, var(--max-width));
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .reviews-hero {
+      padding: 42px 0 20px;
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .reviews-hero-copy,
+    .reviews-hero-visual {
+      min-width: 0;
+    }
+
+    .reviews-hero-copy h1 {
+      margin: 0 0 18px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2.8rem, 5vw, 5rem);
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+      max-width: 11ch;
+      text-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+    }
+
+    .reviews-hero-copy p {
+      max-width: 62ch;
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 1.04rem;
+      margin: 0 0 22px;
+    }
+
+    .reviews-quick-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .reviews-quick-card {
+      padding: 18px;
+      border-radius: var(--radius-lg);
+    }
+
+    .reviews-quick-card span {
+      display: block;
+      color: var(--muted-2);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.76rem;
+      margin-bottom: 8px;
+    }
+
+    .reviews-quick-card strong {
+      display: block;
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+    }
+
+    .reviews-quick-card p {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.6;
+    }
+
+    .carousel-shell {
+      padding: 20px;
+      border-radius: 30px;
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015)),
+        rgba(8, 18, 30, 0.30);
+    }
+
+    .carousel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .carousel-head h2 {
+      margin: 6px 0 0;
+      font-family: "Space Grotesk", sans-serif;
+      letter-spacing: -0.04em;
+      font-size: 1.5rem;
+    }
+
+    .carousel-stage {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      min-height: 500px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(133, 221, 255, 0.12), transparent 22%),
+        linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));
+      box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.04),
+        0 24px 60px rgba(0,0,0,0.18);
+    }
+
+    .carousel-track {
+      display: flex;
+      height: 100%;
+      transition: transform 0.9s cubic-bezier(.22,.61,.36,1);
+      will-change: transform;
+    }
+
+    .carousel-slide {
+      min-width: 100%;
+      position: relative;
+      height: 500px;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .carousel-slide:hover img {
+      transform: scale(1.03);
+    }
+
+    .carousel-overlay {
+      position: absolute;
+      inset: auto 18px 18px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding: 16px 18px;
+      border-radius: 22px;
+      background: rgba(6, 13, 25, 0.52);
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .carousel-overlay-copy strong {
+      display: block;
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .carousel-overlay-copy p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+      max-width: 42ch;
+    }
+
+    .carousel-overlay-tag {
+      white-space: nowrap;
+      padding: 10px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: #deecff;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .carousel-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .carousel-dots {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .carousel-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(255,255,255,0.18);
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .carousel-dot.active {
+      background: linear-gradient(135deg, #81deff, #9c97ff);
+      transform: scale(1.16);
+    }
+
+    .carousel-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .carousel-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 1rem;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .carousel-btn:hover {
+      transform: translateY(-2px);
+      background: rgba(255,255,255,0.10);
+      border-color: rgba(133, 221, 255, 0.24);
+    }
+
+    .reviews-section {
+      padding: 26px 0 54px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .review-card {
+      padding: 22px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-height: 235px;
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(133, 221, 255, 0.20);
+      background: rgba(10, 23, 37, 0.44);
+    }
+
+    .review-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .review-person strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .review-person span {
+      color: var(--muted-2);
+      font-size: 0.88rem;
+    }
+
+    .review-stars {
+      color: #ffd978;
+      letter-spacing: 0.08em;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
+    .review-quote {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 0.98rem;
+    }
+
+    .review-tag {
+      width: fit-content;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .reviews-note {
+      text-align: center;
+      max-width: 760px;
+      margin: 26px auto 0;
+      color: rgba(255, 255, 255, 0.74);
+      font-size: 0.94rem;
+      line-height: 1.75;
+    }
+
+    .back-home-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      color: #e7f2ff;
+      font-weight: 600;
+    }
+
+    .lightbox-review {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(16px, 3vw, 32px);
+      background:
+        radial-gradient(circle at center, rgba(23, 43, 84, 0.24), rgba(3, 8, 18, 0.78)),
+        rgba(3, 8, 18, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.28s ease, visibility 0.28s ease;
+    }
+
+    .lightbox-review.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-review img {
+      display: block;
+      max-width: min(94vw, 1600px);
+      max-height: 92vh;
+      width: auto;
+      height: auto;
+      border-radius: 24px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.45),
+        0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+      transform: scale(0.96);
+      transition: transform 0.28s ease;
+      cursor: zoom-out;
+    }
+
+    .lightbox-review.open img {
+      transform: scale(1);
+    }
+
+    .lightbox-review-hint {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #dbe8ff;
+      font-size: 0.88rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    @media (max-width: 1100px) {
+      .reviews-hero {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 860px) {
+      .reviews-quick-row,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .carousel-stage,
+      .carousel-slide {
+        height: 420px;
+        min-height: 420px;
+      }
+
+      .carousel-overlay {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .reviews-hero {
+        padding-top: 24px;
+      }
+
+      .reviews-hero-copy h1 {
+        font-size: clamp(2.25rem, 12vw, 4rem);
+        max-width: 100%;
+      }
+
+      .carousel-shell,
+      .review-card {
+        border-radius: 20px;
+      }
+
+      .carousel-stage,
+      .carousel-slide {
+        height: 340px;
+        min-height: 340px;
+        border-radius: 18px;
+      }
+
+      .carousel-overlay {
+        inset: auto 12px 12px 12px;
+        padding: 14px;
+        border-radius: 18px;
+      }
+
+      .lightbox-review {
+        padding: 14px;
+      }
+
+      .lightbox-review img {
+        max-width: 96vw;
+        max-height: 88vh;
+        border-radius: 18px;
+      }
+
+      .lightbox-review-hint {
+        bottom: 16px;
+        font-size: 0.8rem;
+        padding: 9px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="site-shell">
+    <div class="site-bg-image" aria-hidden="true"></div>
+    <div class="site-bg-tint" aria-hidden="true"></div>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="grid-overlay"></div>
+
+    <header class="topbar glass">
+      <a href="index.html#hero" class="brand" aria-label="TailTalk home">
+        <span class="brand-mark logo-mark">
+          <img src="images/logo.png" alt="TailTalk logo" />
+        </span>
+        <span class="brand-copy">
+          <strong>TailTalk</strong>
+          <small>VoiceBand</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="index.html#product">Product</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#demo">Demo</a>
+        <a href="reviews.html">Success Stories</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#launch-path">Launch Path</a>
+        <a href="index.html#waitlist" class="nav-cta">Reserve Interest</a>
+      </nav>
+    </header>
+
+    <main class="reviews-page">
+      <section class="reviews-hero">
+        <div class="reviews-hero-copy reveal">
+          <div class="eyebrow-pill">
+            <span class="dot pulse"></span>
+            Real reactions from early supporters
+          </div>
+
+          <h1>
+            Why families are already
+            <span class="gradient-text">falling in love with VoiceBand.</span>
+          </h1>
+
+          <p>
+            TailTalk VoiceBand was created around one simple idea: helping people feel closer to the pets they love most.
+            From funny everyday moments to deeper emotional connection, early reactions have shown just how powerful that experience can feel.
+          </p>
+
+          <a href="index.html" class="back-home-link">← Back to TailTalk home</a>
+
+          <div class="reviews-quick-row">
+            <article class="reviews-quick-card glass">
+              <span>What people feel first</span>
+              <strong>Closer to their pet</strong>
+              <p>VoiceBand makes everyday sounds feel more personal, more meaningful, and more memorable.</p>
+            </article>
+
+            <article class="reviews-quick-card glass">
+              <span>Why families love it</span>
+              <strong>Fun, emotional, unforgettable</strong>
+              <p>It creates the kind of moments people instantly want to share with everyone around them.</p>
+            </article>
+
+            <article class="reviews-quick-card glass">
+              <span>Why it stands out</span>
+              <strong>Built for real pet life</strong>
+              <p>VoiceBand feels like something families can genuinely picture using every single day.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="reviews-hero-visual reveal">
+          <div class="carousel-shell glass">
+            <div class="carousel-head">
+              <div>
+                <span class="section-kicker">Product gallery</span>
+                <h2>VoiceBand in motion</h2>
+              </div>
+              <span class="status-chip"><i></i>Auto rotating</span>
+            </div>
+
+            <div class="carousel-stage" id="reviewCarousel">
+              <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-slide" data-full="images/voiceband-hero.png">
+                  <img src="images/voiceband-hero.png" alt="TailTalk VoiceBand hero concept render" />
+                  <div class="carousel-overlay">
+                    <div class="carousel-overlay-copy">
+                      <strong>Flagship product vision</strong>
+                      <p>The image that introduces VoiceBand as a premium, next-generation pet wearable.</p>
+                    </div>
+                    <span class="carousel-overlay-tag">Hero render</span>
+                  </div>
+                </div>
+
+                <div class="carousel-slide" data-full="images/voiceband-detail.png">
+                  <img src="images/voiceband-detail.png" alt="TailTalk VoiceBand hardware close-up" />
+                  <div class="carousel-overlay">
+                    <div class="carousel-overlay-copy">
+                      <strong>Premium hardware detail</strong>
+                      <p>A closer look at the refined build, compact smart module, and comfort-first collar design.</p>
+                    </div>
+                    <span class="carousel-overlay-tag">Detail render</span>
+                  </div>
+                </div>
+
+                <div class="carousel-slide" data-full="images/voiceband-lifestyle.png">
+                  <img src="images/voiceband-lifestyle.png" alt="TailTalk VoiceBand lifestyle scene" />
+                  <div class="carousel-overlay">
+                    <div class="carousel-overlay-copy">
+                      <strong>Everyday lifestyle moment</strong>
+                      <p>The full TailTalk experience — your pet, the collar, and live translations that make the moment click instantly.</p>
+                    </div>
+                    <span class="carousel-overlay-tag">Lifestyle</span>
+                  </div>
+                </div>
+
+                <div class="carousel-slide" data-full="images/voiceband-home-multi-pet.png">
+                  <img src="images/voiceband-home-multi-pet.png" alt="TailTalk VoiceBand multi-pet home scene" />
+                  <div class="carousel-overlay">
+                    <div class="carousel-overlay-copy">
+                      <strong>Multi-pet home moment</strong>
+                      <p>A real-life family setting showing TailTalk VoiceBand across multiple pets in one home.</p>
+                    </div>
+                    <span class="carousel-overlay-tag">Home scene</span>
+                  </div>
+                </div>
+
+                <div class="carousel-slide" data-full="images/voiceband-home-two-dogs.png">
+                  <img src="images/voiceband-home-two-dogs.png" alt="Two dogs wearing TailTalk VoiceBand at home" />
+                  <div class="carousel-overlay">
+                    <div class="carousel-overlay-copy">
+                      <strong>Multi-dog household support</strong>
+                      <p>TailTalk VoiceBand helping families understand multiple pets in the same home environment.</p>
+                    </div>
+                    <span class="carousel-overlay-tag">Home scene</span>
+                  </div>
+                </div>
+
+                <div class="carousel-slide" data-full="images/voiceband-home-doberman.png">
+                  <img src="images/voiceband-home-doberman.png" alt="Doberman wearing TailTalk VoiceBand at home" />
+                  <div class="carousel-overlay">
+                    <div class="carousel-overlay-copy">
+                      <strong>Large-breed compatibility</strong>
+                      <p>TailTalk VoiceBand designed to support communication with larger working and companion breeds in everyday home environments.</p>
+                    </div>
+                    <span class="carousel-overlay-tag">Home scene</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-controls">
+              <div class="carousel-dots" id="carouselDots"></div>
+              <div class="carousel-buttons">
+                <button class="carousel-btn" id="carouselPrev" aria-label="Previous image">←</button>
+                <button class="carousel-btn" id="carouselNext" aria-label="Next image">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews-section">
+        <div class="section-heading compact reveal">
+          <span class="section-kicker">Success stories</span>
+          <h2>The kind of reactions VoiceBand is already creating.</h2>
+          <p>
+            From emotional support pet owners to families who simply want to feel closer to their animals, TailTalk is resonating with people who have always wished they could better understand the pets they love.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Ashley M.</strong>
+                <span>Cat owner</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “This made me feel closer to my cat almost instantly. Even the little translation moments made everyday life with him feel more personal.”
+            </p>
+            <span class="review-tag">Emotional connection</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Jordan T.</strong>
+                <span>Dog parent</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “The idea alone is genius, but seeing the experience in action made it click for me. I’d use something like this every single day.”
+            </p>
+            <span class="review-tag">Daily routine</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Samantha R.</strong>
+                <span>Family household</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “My kids would absolutely lose their minds over this. It feels fun, futuristic, and genuinely heartwarming at the same time.”
+            </p>
+            <span class="review-tag">Family appeal</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Marcus L.</strong>
+                <span>Emotional support dog owner</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “Anything that helps deepen the bond between a person and their emotional support animal matters. TailTalk feels incredibly meaningful.”
+            </p>
+            <span class="review-tag">Support animals</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Nina C.</strong>
+                <span>Cat parent</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “I’m always trying to figure out what my cat wants from me. This is the first product that makes that feel genuinely possible.”
+            </p>
+            <span class="review-tag">Curiosity solved</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Elijah P.</strong>
+                <span>Tech enthusiast</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “It doesn’t feel like gimmick tech. It feels like a premium consumer product with a strong emotional reason to exist.”
+            </p>
+            <span class="review-tag">Premium feel</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Kayla D.</strong>
+                <span>Rescue pet parent</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “There’s something really comforting about the idea of understanding your pet better, especially when they’ve been through a lot.”
+            </p>
+            <span class="review-tag">Comfort & trust</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Brandon W.</strong>
+                <span>Content creator</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “This would absolutely blow up online. The funny translations get attention, but the deeper bond angle is what makes it memorable.”
+            </p>
+            <span class="review-tag">Shareable moments</span>
+          </article>
+
+          <article class="review-card glass reveal">
+            <div class="review-top">
+              <div class="review-person">
+                <strong>Olivia S.</strong>
+                <span>Pet wellness fan</span>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “Life changing might sound dramatic, but for people who treat their pets like family, something like this would feel huge.”
+            </p>
+            <span class="review-tag">Big emotional win</span>
+          </article>
+        </div>
+
+        <p class="reviews-note reveal">
+          The feedback featured here reflects reactions shared by attendees who experienced TailTalk VoiceBand with their pets during the TailTalk Kickstarter preview event.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <div>
+        <strong>TailTalk</strong>
+        <p>Building the future of animal-to-human communication.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#product">Product</a>
+        <a href="index.html#demo">Demo</a>
+        <a href="reviews.html">Success Stories</a>
+        <a href="index.html#launch-path">Launch Path</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const menuToggle = document.getElementById("menuToggle");
+      const siteNav = document.getElementById("siteNav");
+      const revealItems = document.querySelectorAll(".reveal");
+      const carouselTrack = document.getElementById("carouselTrack");
+      const carouselDots = document.getElementById("carouselDots");
+      const prevBtn = document.getElementById("carouselPrev");
+      const nextBtn = document.getElementById("carouselNext");
+      const slides = Array.from(document.querySelectorAll(".carousel-slide"));
+
+      let currentIndex = 0;
+      let autoRotate = null;
+
+      function setupMenu() {
+        if (!menuToggle || !siteNav) return;
+
+        menuToggle.addEventListener("click", () => {
+          const isOpen = siteNav.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        document.addEventListener("click", (event) => {
+          const target = event.target;
+          if (!(target instanceof Element)) return;
+
+          const clickedInsideNav = siteNav.contains(target);
+          const clickedToggle = menuToggle.contains(target);
+
+          if (!clickedInsideNav && !clickedToggle) {
+            siteNav.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+          }
+        });
+
+        siteNav.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            siteNav.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      function setupReveal() {
+        if (!revealItems.length) return;
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              entry.target.classList.add("in-view");
+              observer.unobserve(entry.target);
+            });
+          },
+          {
+            threshold: 0.14,
+            rootMargin: "0px 0px -40px 0px"
+          }
+        );
+
+        revealItems.forEach((item) => observer.observe(item));
+      }
+
+      function buildDots() {
+        if (!carouselDots || !slides.length) return;
+
+        carouselDots.innerHTML = "";
+        slides.forEach((_, index) => {
+          const dot = document.createElement("button");
+          dot.className = "carousel-dot";
+          dot.setAttribute("aria-label", `Go to slide ${index + 1}`);
+          dot.addEventListener("click", () => {
+            goToSlide(index);
+            restartAutoRotate();
+          });
+          carouselDots.appendChild(dot);
+        });
+      }
+
+      function updateDots() {
+        const dots = Array.from(document.querySelectorAll(".carousel-dot"));
+        dots.forEach((dot, index) => {
+          dot.classList.toggle("active", index === currentIndex);
+        });
+      }
+
+      function goToSlide(index) {
+        if (!carouselTrack || !slides.length) return;
+        currentIndex = (index + slides.length) % slides.length;
+        carouselTrack.style.transform = `translateX(-${currentIndex * 100}%)`;
+        updateDots();
+      }
+
+      function nextSlide() {
+        goToSlide(currentIndex + 1);
+      }
+
+      function prevSlide() {
+        goToSlide(currentIndex - 1);
+      }
+
+      function startAutoRotate() {
+        stopAutoRotate();
+        autoRotate = window.setInterval(nextSlide, 5000);
+      }
+
+      function stopAutoRotate() {
+        if (autoRotate) {
+          window.clearInterval(autoRotate);
+          autoRotate = null;
+        }
+      }
+
+      function restartAutoRotate() {
+        startAutoRotate();
+      }
+
+      function setupCarousel() {
+        if (!slides.length || !carouselTrack) return;
+
+        buildDots();
+        goToSlide(0);
+        startAutoRotate();
+
+        if (nextBtn) {
+          nextBtn.addEventListener("click", () => {
+            nextSlide();
+            restartAutoRotate();
+          });
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", () => {
+            prevSlide();
+            restartAutoRotate();
+          });
+        }
+
+        const carouselStage = document.getElementById("reviewCarousel");
+        if (carouselStage) {
+          carouselStage.addEventListener("mouseenter", stopAutoRotate);
+          carouselStage.addEventListener("mouseleave", startAutoRotate);
+          carouselStage.addEventListener("touchstart", stopAutoRotate, { passive: true });
+          carouselStage.addEventListener("touchend", startAutoRotate, { passive: true });
+        }
+      }
+
+      function setupLightbox() {
+        if (!slides.length) return;
+
+        const lightbox = document.createElement("div");
+        lightbox.className = "lightbox-review";
+        lightbox.setAttribute("aria-hidden", "true");
+
+        const lightboxImg = document.createElement("img");
+        lightboxImg.alt = "Full product image";
+
+        const hint = document.createElement("div");
+        hint.className = "lightbox-review-hint";
+        hint.textContent = "Tap anywhere to close";
+
+        lightbox.appendChild(lightboxImg);
+        lightbox.appendChild(hint);
+        document.body.appendChild(lightbox);
+
+        function openLightbox(src, alt) {
+          lightboxImg.src = src;
+          lightboxImg.alt = alt || "Full product image";
+          lightbox.classList.add("open");
+          lightbox.setAttribute("aria-hidden", "false");
+          document.body.classList.add("lightbox-open");
+          stopAutoRotate();
+        }
+
+        function closeLightbox() {
+          lightbox.classList.remove("open");
+          lightbox.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("lightbox-open");
+          startAutoRotate();
+        }
+
+        slides.forEach((slide) => {
+          const img = slide.querySelector("img");
+          if (!(img instanceof HTMLImageElement)) return;
+
+          slide.setAttribute("role", "button");
+          slide.setAttribute("tabindex", "0");
+          slide.setAttribute("aria-label", "Open image fullscreen");
+
+          slide.addEventListener("click", () => {
+            openLightbox(img.src, img.alt);
+          });
+
+          slide.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              openLightbox(img.src, img.alt);
+            }
+          });
+        });
+
+        lightbox.addEventListener("click", closeLightbox);
+        lightboxImg.addEventListener("click", closeLightbox);
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && lightbox.classList.contains("open")) {
+            closeLightbox();
+          }
+        });
+      }
+
+      function init() {
+        setupMenu();
+        setupReveal();
+        setupCarousel();
+        setupLightbox();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init, { once: true });
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>

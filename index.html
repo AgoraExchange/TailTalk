@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#08111f" />
+  <title>TailTalk — VoiceBand</title>
+  <meta name="description" content="TailTalk is building the future of pet communication with VoiceBand — a premium AI-powered smart collar concept for cats and dogs." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <div class="site-bg-image" aria-hidden="true"></div>
+    <div class="site-bg-tint" aria-hidden="true"></div>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="grid-overlay"></div>
+
+    <header class="topbar glass">
+      <a href="#hero" class="brand" aria-label="TailTalk home">
+        <span class="brand-mark logo-mark">
+          <img src="images/logo.png" alt="TailTalk logo" />
+        </span>
+        <span class="brand-copy">
+          <strong>TailTalk</strong>
+          <small>VoiceBand</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="#product">Product</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#demo">Demo</a>
+        <a href="reviews.html">Success Stories</a>
+        <a href="#faq">FAQ</a>
+        <a href="#launch-path">Launch Path</a>
+        <a href="#waitlist" class="nav-cta">Reserve Interest</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-pill">
+            <span class="dot pulse"></span>
+            Silicon Valley-grade pet tech, reimagined
+          </div>
+
+          <h1>
+            The first collar concept built to
+            <span class="gradient-text">turn pet vocals into human meaning.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Meet <strong>TailTalk VoiceBand</strong> — a premium AI-powered smart collar concept designed for cats and dogs.
+            It listens for vocal patterns, identifies probable intent, and transforms everyday sounds into clear, real-time translations for owners.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#waitlist" class="btn btn-primary">Join the Early Waitlist</a>
+            <a href="#launch-path" class="btn btn-secondary">See Launch Progress</a>
+          </div>
+
+          <div class="hero-stats">
+            <article class="stat-card glass soft-reveal">
+              <span class="stat-label">Use Case</span>
+              <strong>Cats + Dogs</strong>
+              <p>Designed for home, mobile, browser, and future hardware experiences.</p>
+            </article>
+            <article class="stat-card glass soft-reveal">
+              <span class="stat-label">Core Experience</span>
+              <strong>Real-Time Intent</strong>
+              <p>Live audio detection, instant text output, and optional text-to-speech where supported.</p>
+            </article>
+            <article class="stat-card glass soft-reveal">
+              <span class="stat-label">Future Product</span>
+              <strong>Smart VoiceBand</strong>
+              <p>A comfort-first wearable with an integrated listening module and companion software ecosystem.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-device glass">
+            <div class="hero-device-top">
+              <div>
+                <span class="panel-tag">Concept Preview</span>
+                <h2>VoiceBand System</h2>
+              </div>
+              <div class="status-cluster">
+                <span class="status-chip"><i></i>Listening</span>
+                <span class="status-chip muted">Cat Mode</span>
+              </div>
+            </div>
+
+            <div class="device-stage">
+              <div class="device-glow"></div>
+
+              <div class="product-render-frame">
+                <img src="images/voiceband-hero.png" alt="TailTalk VoiceBand concept render" class="product-render" onerror="this.closest('.product-render-frame').classList.add('fallback-visible'); this.style.display='none';" />
+                <div class="render-fallback">
+                  <div class="collar-loop"></div>
+                  <div class="collar-module">
+                    <span>AI</span>
+                  </div>
+                  <div class="mini-ring"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="translation-card glass-dark">
+              <div class="translation-header">
+                <span class="tiny-label">Live Translation Feed</span>
+                <span class="live-dot"></span>
+              </div>
+
+              <div class="wave-row" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+
+              <div class="translation-lines" id="translationFeed">
+                <p><span class="speaker">Skips:</span> “I’m hungry. The bowl situation is unacceptable.”</p>
+                <p><span class="speaker">System:</span> Intent confidence 94%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="logo-strip reveal">
+        <p>Built like a venture-backed startup concept for the future of pet communication.</p>
+        <div class="logo-strip-grid">
+          <span>AI Audio</span>
+          <span>Wearable Tech</span>
+          <span>Behavior Signals</span>
+          <span>Comfort Design</span>
+          <span>Consumer Hardware</span>
+        </div>
+      </section>
+
+      <section class="section split-section" id="product">
+        <div class="section-heading reveal">
+          <span class="section-kicker">The product</span>
+          <h2>Designed to feel like premium pet wear — not a clunky gadget.</h2>
+          <p>
+            VoiceBand combines refined industrial design with an owner-friendly experience.
+            It is envisioned as lightweight, breathable, waterproof, and durable enough for daily wear,
+            while the smart module remains sleek, compact, and unobtrusive. Every detail is meant to feel
+            premium, comfortable, and ready for real pet life.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <article class="feature-panel glass reveal">
+            <div class="feature-icon">01</div>
+            <h3>Premium comfort materials</h3>
+            <p>
+              VoiceBand is imagined with neoprene-padded nylon — a top-tier collar material that combines
+              long-lasting durability with soft, cushioned comfort for everyday wear.
+            </p>
+          </article>
+
+          <article class="feature-panel glass reveal">
+            <div class="feature-icon">02</div>
+            <h3>Waterproof and everyday-ready</h3>
+            <p>
+              Built for real pet life, the concept is designed to handle splashes, wet grass, muddy play,
+              and active outdoor use without sacrificing comfort or performance.
+            </p>
+          </article>
+
+          <article class="feature-panel glass reveal">
+            <div class="feature-icon">03</div>
+            <h3>Focused on your pet’s voice</h3>
+            <p>
+              A short-range listening concept designed to prioritize the wearer’s vocalizations over surrounding
+              room noise, helping keep translations more personal and more relevant.
+            </p>
+          </article>
+
+          <article class="feature-panel glass reveal">
+            <div class="feature-icon">04</div>
+            <h3>Companion software ecosystem</h3>
+            <p>
+              Mobile web access, desktop concepts, translation history, behavior trends, and future intelligent
+              alerts all come together to support the full TailTalk experience.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section band-section reveal" id="how-it-works">
+        <div class="section-heading compact">
+          <span class="section-kicker">How it works</span>
+          <h2>From vocal pattern to owner-friendly translation.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card glass">
+            <span class="step-number">1</span>
+            <h3>Listen</h3>
+            <p>The web app or desktop software begins listening once the user grants microphone access.</p>
+          </article>
+          <article class="step-card glass">
+            <span class="step-number">2</span>
+            <h3>Detect</h3>
+            <p>The system identifies meows, barks, whines, chirps, and recurring vocal signatures tied to likely intent.</p>
+          </article>
+          <article class="step-card glass">
+            <span class="step-number">3</span>
+            <h3>Interpret</h3>
+            <p>An AI layer maps each sound pattern to likely meanings such as hunger, curiosity, playfulness, stress, or attention-seeking.</p>
+          </article>
+          <article class="step-card glass">
+            <span class="step-number">4</span>
+            <h3>Respond</h3>
+            <p>Translations appear on screen in real time, with optional text-to-speech when supported by the device.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section showcase-grid" id="demo">
+        <div class="demo-card glass reveal">
+          <div class="demo-card-top">
+            <div>
+              <span class="section-kicker">Software glimpse</span>
+              <h2>Web translator preview</h2>
+            </div>
+            <span class="status-chip"><i></i>Prototype UI</span>
+          </div>
+
+          <div class="mock-app">
+            <div class="mock-sidebar">
+              <div class="mock-brand">
+                <span class="brand-mark small logo-mark">
+                  <img src="images/logo.png" alt="TailTalk logo" />
+                </span>
+                <div>
+                  <strong>TailTalk</strong>
+                  <small>Live session</small>
+                </div>
+              </div>
+              <button class="mock-nav active">Translation Feed</button>
+              <button class="mock-nav">Behavior History</button>
+              <button class="mock-nav">Pet Profiles</button>
+              <button class="mock-nav">Voice Learning</button>
+            </div>
+
+            <div class="mock-main">
+              <div class="mock-topbar">
+                <div>
+                  <span class="tiny-label">Mic status</span>
+                  <strong id="micStatusText">Ready to translate</strong>
+                </div>
+                <button class="btn btn-secondary mini" id="demoMicBtn">Simulate Listening</button>
+              </div>
+
+              <div class="mock-feed" id="mockFeed">
+                <article class="feed-entry active-feed">
+                  <span class="feed-time">Now</span>
+                  <strong>Detected: Repeated meow pattern</strong>
+                  <p>Possible meaning: “Hey, check my bowl.”</p>
+                </article>
+                <article class="feed-entry">
+                  <span class="feed-time">2 min ago</span>
+                  <strong>Detected: Short curious chirp</strong>
+                  <p>Possible meaning: “What are you doing?”</p>
+                </article>
+                <article class="feed-entry">
+                  <span class="feed-time">5 min ago</span>
+                  <strong>Detected: Door-focused vocalization</strong>
+                  <p>Possible meaning: “Open this right now, human.”</p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="software-access">
+            <div class="software-access-head">
+              <span class="section-kicker">Beta access</span>
+              <h3>Try the software before the collar launches.</h3>
+              <p>
+                TailTalk begins with software. Download the desktop beta for real-time cat-audio listening and live text-to-speech,
+                or launch the web experience when your browser version is ready.
+              </p>
+            </div>
+
+            <div class="software-access-grid">
+              <article class="software-access-card glass-dark">
+                <div class="software-access-copy">
+                  <span class="software-access-tag">Desktop Beta</span>
+                  <h4>Python translator software</h4>
+                  <p>
+                    A downloadable desktop beta that listens for cat audio and plays real-time spoken translations as vocal patterns are detected.
+                  </p>
+                </div>
+                <div class="software-access-actions">
+                  <a href="software/TailTalk-Beta.zip" class="btn btn-primary mini" download>Download Beta</a>
+                </div>
+              </article>
+
+              <article class="software-access-card glass-dark">
+                <div class="software-access-copy">
+                  <span class="software-access-tag">Web Version</span>
+                  <h4>Browser-based TailTalk</h4>
+                  <p>
+                    The mobile-friendly web version gives users quick access to the TailTalk experience from their phone, tablet, or desktop browser.
+                  </p>
+                </div>
+                <div class="software-access-actions">
+                  <a href="#" class="btn btn-secondary mini" id="webVersionBtn" target="_blank" rel="noopener">Launch Web Version</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="image-stack reveal">
+          <article class="image-card glass">
+            <div class="image-copy">
+              <span class="section-kicker">Product detail</span>
+              <h3>VoiceBand up close</h3>
+              <p>A closer look at the hardware concept, showcasing the premium build, compact module, and refined collar design.</p>
+            </div>
+            <div class="image-slot detail-slot">
+              <img src="images/voiceband-detail.png" alt="TailTalk product detail concept" onerror="this.parentElement.classList.add('empty'); this.style.display='none';" />
+              <span class="slot-placeholder">TailTalk VoiceBand up close</span>
+            </div>
+          </article>
+
+          <article class="image-card glass">
+            <div class="image-copy">
+              <span class="section-kicker">Lifestyle preview</span>
+              <h3>TailTalk in the real world</h3>
+              <p>A glimpse at the experience owners are buying into — premium pet tech designed for everyday life.</p>
+            </div>
+            <div class="image-slot lifestyle-slot">
+              <img src="images/voiceband-lifestyle.png" alt="TailTalk lifestyle concept" onerror="this.parentElement.classList.add('empty'); this.style.display='none';" />
+              <span class="slot-placeholder">Real-time translation from your pet</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section metrics-section reveal">
+        <div class="section-heading compact left-align">
+          <span class="section-kicker">Why this can hit</span>
+          <h2>This is bigger than a gadget. It’s a new emotional consumer category.</h2>
+          <p>
+            TailTalk sits at the intersection of AI, pet care, wearable technology, and emotional connection.
+            That combination is exactly the kind of story that gets people curious, sharing, and buying in early.
+          </p>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-box glass">
+            <strong>Emotional Hook</strong>
+            <p>Pet owners have always wanted to understand what their animal is trying to say.</p>
+          </article>
+          <article class="metric-box glass">
+            <strong>Viral Potential</strong>
+            <p>Live translations, funny moments, and relatable reactions create natural shareability.</p>
+          </article>
+          <article class="metric-box glass">
+            <strong>Hardware Story</strong>
+            <p>Software proves the concept first, while VoiceBand becomes the premium flagship product.</p>
+          </article>
+          <article class="metric-box glass">
+            <strong>Recurring Ecosystem</strong>
+            <p>Future expansion can include profiles, analytics, wellness alerts, and subscription features.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section investors-section" id="launch-path">
+        <div class="investor-copy reveal">
+          <span class="section-kicker">Current progress</span>
+          <h2>TailTalk is no longer just an idea — it’s moving through the final steps toward the VoiceBand launch.</h2>
+          <p>
+            The concept started as software: first as a desktop translation experience, then as a mobile-friendly web version built for broader access.
+            Now the focus is on bringing that same experience into the final product itself — the <strong>TailTalk VoiceBand</strong>.
+            We’re now at the stage where the product vision is clear, the experience is defined, and the next move is building demand through early signups and launch interest.
+          </p>
+          <ul class="investor-points">
+            <li>Phase 1 established the core translation experience through desktop software</li>
+            <li>Phase 2 expanded the concept into a mobile-friendly web platform</li>
+            <li>Phase 3 brings the product into its final wearable form with VoiceBand</li>
+            <li>The current goal is to build momentum through the waitlist ahead of launch</li>
+          </ul>
+        </div>
+
+        <div class="investor-panel glass reveal">
+          <div class="panel-tag">Launch Progress</div>
+          <div class="panel-row">
+            <span>Phase 1</span>
+            <strong>Python desktop software prototype completed</strong>
+          </div>
+          <div class="panel-row">
+            <span>Phase 2</span>
+            <strong>Mobile-friendly web experience completed</strong>
+          </div>
+          <div class="panel-row">
+            <span>Phase 3</span>
+            <strong>VoiceBand collar concept and product design in progress</strong>
+          </div>
+          <div class="panel-row">
+            <span>Current Stage</span>
+            <strong>Building launch interest and growing the TailTalk waitlist</strong>
+          </div>
+          <div class="panel-row">
+            <span>Next Step</span>
+            <strong>Final product rollout and early customer contact via email</strong>
+          </div>
+          <div class="panel-row final">
+            <span>Status</span>
+            <strong>Approaching launch</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <div class="section-heading compact reveal">
+          <span class="section-kicker">Questions people will ask</span>
+          <h2>Built to answer the obvious “okay, but how does this work?” energy.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item glass reveal" open>
+            <summary>Is TailTalk live right now?</summary>
+            <p>TailTalk is currently presented as an early-stage concept brand and launch story centered around the upcoming VoiceBand ecosystem.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>Will it work for both cats and dogs?</summary>
+            <p>Yes — TailTalk is being built with both cats and dogs in mind, with pet-specific sound interpretation models and owner-friendly experiences tailored to each.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>What happens if text-to-speech is blocked on mobile?</summary>
+            <p>The experience is designed to still work visually on screen, so even if a browser blocks text-to-speech or autoplay audio, the user still gets the translation instantly in text form.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>Why a collar instead of just an app?</summary>
+            <p>The collar makes the experience feel purpose-built, premium, and far more personal. It also helps keep the listening experience focused on the specific pet wearing it rather than the whole room.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>Is VoiceBand waterproof?</summary>
+            <p>Yes — VoiceBand is being designed as a fully waterproof collar concept built for real everyday pet life, including water, splashes, wet grass, muddy play, and active outdoor use.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>Is it safe and durable for everyday wear?</summary>
+            <p>Absolutely. VoiceBand is imagined as a comfort-first, safety-conscious product made for daily wear, with a secure fit, durable materials, and a build designed to handle active pets without feeling bulky or uncomfortable.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>What materials is the collar made from?</summary>
+            <p>VoiceBand is envisioned using premium neoprene-padded nylon, a top-tier choice for pet collars because it combines long-lasting durability with exceptional comfort. The soft neoprene padding helps prevent irritation or rubbing, while the rugged, water-resistant nylon is ideal for active pets, including those that love swimming, running, or getting muddy.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>Will it be comfortable for pets to wear all day?</summary>
+            <p>That is a major part of the design. VoiceBand is being imagined as lightweight, breathable, flexible, and comfortable enough for extended daily wear so it feels more like premium pet gear than a piece of hard tech.</p>
+          </details>
+
+          <details class="faq-item glass reveal">
+            <summary>How will owners know when it launches?</summary>
+            <p>Anyone who joins the TailTalk waitlist will be first in line for launch updates, product news, future reveals, and early contact as the VoiceBand moves closer to release.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section waitlist-section" id="waitlist">
+        <div class="waitlist-box glass reveal">
+          <div class="waitlist-copy">
+            <span class="section-kicker">Reserve interest</span>
+            <h2>Get on the list before VoiceBand launches.</h2>
+            <p>
+              Ideal for early adopters, pet lovers, content creators, marketing partners, and future customers who want to be first in line when TailTalk goes live.
+            </p>
+          </div>
+
+          <form class="waitlist-form" id="waitlistForm">
+            <label>
+              Full name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email address
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              I’m interested as a...
+              <select name="interest">
+                <option>Pet owner</option>
+                <option>Investor</option>
+                <option>Creator / Influencer</option>
+                <option>Retail / Partner</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn-primary wide">Join Waitlist</button>
+            <p class="form-note" id="formNote">Join our waitlist to be among the first to experience TailTalk VoiceBand. Early supporters will also receive an exclusive 35% off offer plus a complimentary additional collar.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <div>
+        <strong>TailTalk</strong>
+        <p>Building the future of animal-to-human communication.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#product">Product</a>
+        <a href="#demo">Demo</a>
+        <a href="reviews.html">Success Stories</a>
+        <a href="#launch-path">Launch Path</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
